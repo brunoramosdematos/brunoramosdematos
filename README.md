@@ -10,7 +10,7 @@ At JetPatch, I led IT and DevOps and tested upgrades with QA. One evening, a cor
 
 ## Try it yourself
 
-**[PowerShell lab](https://resources.brunomatos.dev/blog/test-an-ai-generated-fix/#lab)**  
+**[PowerShell lab](https://github.com/brunoramosdematos/powershell-report-freshness)**  
 An export succeeds, but the next shift still sees the previous run’s report. Use synthetic data to test an AI assistant’s suggestion to wait and retry.
 
 **[Freelancer Calculator Portugal](https://github.com/brunoramosdematos/freelancer-calculator-pt)**  
